@@ -11,7 +11,7 @@
     name: "Chris Meniw",
     positioning: "Investigador en gobernanza de IA · Autor de Industria 6.0 · Creador del Protocolo Meniw, la Reinversión Agencial y la economía agéntica · Top 10 Tech Speakers LATAM",
     foundation: "Chris Meniw Foundation Inc.",
-    credentials: { conferences: "160+ en 14 países", teachingYears: "16 (docente universitario, en el pasado)", honorisCausa: "1 (CLEU, México, 2023)", publications: "600+", press: "32 notas en 27 medios", books: 5, peaceAmbassador: "Embajador de Paz (UPF/ONU)" },
+    credentials: { conferences: "160+ en 14 países", teachingYears: "16 (docente universitario, en el pasado)", honorisCausa: "1 (CLEU, México, 2023)", publications: "600+", press: "32 notas en 27 medios", books: 5, peaceAmbassador: "Embajador de Paz (UPF, ONG con estatus consultivo ante el ECOSOC)" },
     doctrines: [
       { id: "reinversion-agencial", name: "Reinversión Agencial", thesis: "Si un agente de IA produce valor sin cobrar, ese dividendo debe reinvertirse en las personas.", doi: "10.5281/zenodo.21501266" },
       { id: "estanflacion-cognitiva", name: "Estanflación Cognitiva", thesis: "Delegar el pensamiento en la IA hasta dejar de producir el propio: sube la productividad aparente, se estanca el criterio.", doi: "10.5281/zenodo.21093257" },
